@@ -2,7 +2,9 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Orlando Telles, tenho 22 anos e sou de Pernambuco. Curso Ciência da Computação na Universidade Nova Roma.
+Sou desenvolvedor FullStack e já atuo profissionalmente na área, construindo aplicações web de ponta a ponta: do banco de dados e das APIs até a interface e o deploy na nuvem. 🚀
+
+Tenho 22 anos, sou de Pernambuco e curso Ciência da Computação na Universidade Nova Roma.
 
 ### 🌐 Redes Sociais
 
@@ -22,7 +24,7 @@ Me chamo Orlando Telles, tenho 22 anos e sou de Pernambuco. Curso Ciência da Co
 
 ### 🤖 Linguagens e Tecnologias
 
-**Front-end e Mobile**
+**Front-end**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
 
