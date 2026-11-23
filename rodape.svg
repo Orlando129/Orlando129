@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 220" width="900" height="220">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1b27"/>
+      <stop offset="1" stop-color="#24283b"/>
+    </linearGradient>
+    <linearGradient id="onda" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="0.5" stop-color="#bb9af7"/>
+      <stop offset="1" stop-color="#7aa2f7"/>
+    </linearGradient>
+    <clipPath id="cartao">
+      <rect width="900" height="220" rx="16"/>
+    </clipPath>
+    <g id="pata" fill="#bb9af7">
+      <path d="M0 -12 C1.5 -3 3 -1.5 12 0 C3 1.5 1.5 3 0 12 C-1.5 3 -3 1.5 -12 0 C-3 -1.5 -1.5 -3 0 -12 Z"/>
+    </g>
+  </defs>
+
+  <style>
+    .p {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: passo 5s ease-out infinite both;
+    }
+    .p1 { animation-delay: 0s; }
+    .p2 { animation-delay: .35s; }
+    .p3 { animation-delay: .7s; }
+    .p4 { animation-delay: 1.05s; }
+    .p5 { animation-delay: 1.4s; }
+    .p6 { animation-delay: 1.75s; }
+    .p7 { animation-delay: 2.1s; }
+    .p8 { animation-delay: 2.45s; }
+    @keyframes passo {
+      0%   { opacity: 0; transform: scale(.5); }
+      8%   { opacity: .9; transform: scale(1); }
+      55%  { opacity: .9; }
+      75%, 100% { opacity: 0; }
+    }
+    .onda1 { animation: anda 9s linear infinite; }
+    .onda2 { animation: anda 14s linear infinite reverse; }
+    @keyframes anda {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-900px); }
+    }
+    .titulo {
+      font: 700 30px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif;
+      fill: #c0caf5;
+    }
+    .sub {
+      font: 400 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif;
+      fill: #7aa2f7;
+      letter-spacing: 1px;
+    }
+  </style>
+
+  <g clip-path="url(#cartao)">
+    <rect width="900" height="220" fill="url(#fundo)"/>
+
+    <!-- brilhos -->
+    <g transform="translate(95,40)"><use class="p p1" xlink:href="#pata"/></g>
+    <g transform="translate(195,62)"><use class="p p2" xlink:href="#pata"/></g>
+    <g transform="translate(295,40)"><use class="p p3" xlink:href="#pata"/></g>
+    <g transform="translate(395,62)"><use class="p p4" xlink:href="#pata"/></g>
+    <g transform="translate(495,40)"><use class="p p5" xlink:href="#pata"/></g>
+    <g transform="translate(595,62)"><use class="p p6" xlink:href="#pata"/></g>
+    <g transform="translate(695,40)"><use class="p p7" xlink:href="#pata"/></g>
+    <g transform="translate(795,62)"><use class="p p8" xlink:href="#pata"/></g>
+
+    <text class="titulo" x="450" y="122" text-anchor="middle">Obrigado pela visita!</text>
+    <text class="sub" x="450" y="150" text-anchor="middle">Desenvolvedor FullStack — feito em Pernambuco</text>
+
+    <!-- ondas -->
+    <path class="onda2" fill="url(#onda)" opacity=".35"
+      d="M0 188 Q150 168 300 188 T600 188 T900 188 T1200 188 T1500 188 T1800 188 V220 H0 Z"/>
+    <path class="onda1" fill="url(#onda)" opacity=".8"
+      d="M0 198 Q112.5 182 225 198 T450 198 T675 198 T900 198 T1125 198 T1350 198 T1575 198 T1800 198 V220 H0 Z"/>
+  </g>
+</svg>
