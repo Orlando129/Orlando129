@@ -74,7 +74,7 @@
     <g transform="translate(795,62)"><use class="p p8" xlink:href="#pata"/></g>
 
     <text class="titulo" x="450" y="122" text-anchor="middle">Obrigado pela visita!</text>
-    <text class="sub" x="450" y="152" text-anchor="middle"><tspan class="num" id="commits">488</tspan> commits e contando</text>
+    <text class="sub" x="450" y="152" text-anchor="middle"><tspan class="num" id="commits">520</tspan> commits e contando</text>
 
     <!-- ondas -->
     <path class="onda2" fill="url(#onda)" opacity=".35"
